@@ -1,0 +1,1 @@
+Welcome to the mad_cart wiki!
