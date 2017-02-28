@@ -2,7 +2,7 @@
 
 ## Contributing
 
-At Mad Mimi we are actively looking for new MadCart integrations and so we will pay a bounty of $500 for any new CRM/Shopping Cart integrations that follow the guidelines and are well tested. Please make sure you have cleared the integration with us before embarking on the project to build the integration. You can discuss which integration you would like to build with us [over here](https://github.com/madmimi/mad_cart/issues/4) or if you prefer, shoot us an email to <developers@madmimi.com>
+At Mad Mimi we are actively looking for new MadCart integrations ~~and so we will pay a bounty of $500 for any new CRM/Shopping Cart integrations that follow the guidelines and are well tested. Please make sure you have cleared the integration with us before embarking on the project to build the integration.~~ You can discuss which integration you would like to build with us [over here](https://github.com/madmimi/mad_cart/issues/4) or if you prefer, shoot us an email to <developers@madmimi.com>
 
 0. If you're going to add an integration, let us know which [over here](https://github.com/madmimi/mad_cart/issues/4)
 1. Fork it
@@ -10,15 +10,6 @@ At Mad Mimi we are actively looking for new MadCart integrations and so we will 
 3. Commit your changes (`git commit -am 'Add some feature'`)
 4. Push to the branch (`git push origin my-new-feature`)
 5. Create new Pull Request
-
-### Some ground rules
-
-- You must let us know which integration you would like to build [over here](https://github.com/madmimi/mad_cart/issues/4)
-- We must confirm that you are working on the integration
-- We will only accept one person or team working on a particular integration (this is not a competition)
-- You have 2 weeks within which to deliver the integration after which we may pass it on to another interested person or team
-- We will pay the $500 bounty via PayPal
-- We are the final arbiters of whether an integration is complete enough, well written enough, documented enough and well tested enough to be accepted
 
 ## The CRM/Store Class
 
